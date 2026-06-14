@@ -46,6 +46,8 @@ Run the analysis:
 
 -python3 recommendation.py
 
+--> A pre-downloaded data/ folder is included in the repository, so you can skip this step and run recommendation.py directly if you just want to try it out.
+
 #Available tickers
 
 `AAPL` `GLD` `GOOGL` `GS` `JNJ` `META` `MSFT` `NESN.SW` `NOVN.SW` `NVDA` `PG`
